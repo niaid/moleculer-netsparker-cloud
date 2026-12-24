@@ -5,7 +5,8 @@
 - 
 
 ##### IMPROVEMENT
-- 
+- Upgrade `minimatch` from `3.0.5` to `3.1.5` to fix GHSA-7r86-cg39-jmmj.
+- Upgrade `lodash` from `4.17.21` to `4.18.1` to fix GHSA-r5fr-rjxr-66jc, GHSA-xxjr-mmjv-4gpg.
 
 ##### BUG FIX
 - 
